@@ -1,4 +1,4 @@
-#Write 3 custom decorators (timer, logger, auth_required)
+"""Write 3 custom decorators (timer, logger, auth_required)"""
 import time
 
 #logger decorator

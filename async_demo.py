@@ -1,4 +1,5 @@
-#Build an async function with asyncio for parallel API calls. 
+"""Build an async function with asyncio for parallel API calls."""
+
 import asyncio
 async def api_call_1():
     print("Fetching data from API 1...")

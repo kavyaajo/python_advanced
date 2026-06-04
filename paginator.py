@@ -1,4 +1,5 @@
-#Write a generator for paginated DB results
+"""Write a generator for paginated DB results"""
+
 def paginate(data,page_size):
     for i in range(0,len(data),page_size):
         yield data[i:i+page_size]
